@@ -1,4 +1,4 @@
-# Phase 1: Preparation & Setup
+# Preparation & Setup
 
 ## Prerequisites
 
