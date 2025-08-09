@@ -1,4 +1,4 @@
-# Phase 2: RESTful API
+# RESTful API
 
 ## Routes (notesRouter.js)
 
